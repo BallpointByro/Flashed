@@ -1,0 +1,20 @@
+{
+  "subjects": {
+    "ENGLISH": {
+      "cards": {
+        "1": {
+          "question": "I don't play ____",
+          "answer": "I don't play `golf`. \nThis means Inspector Goole doesn't mingle with the upper classes"
+        }
+      }
+    },
+    "SCIENCE": {
+      "cards": [
+        {
+          "question": "What is the chemical symbol for Sodium Hypobromite",
+          "answer": "NaBrO"
+        }
+      ]
+    }
+  }
+}
