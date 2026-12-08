@@ -2,7 +2,7 @@
 // Use `use rand::RngExt;`
 
 use iced::alignment::Horizontal;
-use iced::widget::{button, container, float, stack, text, text_editor, text_input};
+use iced::widget::{button, container, float, stack, text, text_input};
 use iced::{Element, Length, Size, Vector, window};
 // For random number (card choosing)
 use rand::RngExt;
@@ -149,6 +149,12 @@ fn place_at<'a>(widget: impl Into<Element<'a, Message>>, x: f32, y: f32) -> Elem
 fn view(state: &State) -> Element<'_, Message> {
     let background = container("").width(Length::Fill).height(Length::Fill);
 
+    // Version control
+    // "d": Development/Testing Build
+    // "r": Release Build
+    let version = "0.1d";
+    let version_text = place_at(text(version), 600.0, 5.0);
+
     let subject_entry = place_at(
         text_input("Subject to revise", &state.subject)
             .on_input(Message::SubjectChanged)
@@ -204,6 +210,7 @@ fn view(state: &State) -> Element<'_, Message> {
 
     stack![
         background,
+        version_text,
         subject_entry,
         flip_card_button,
         next_card_button,
