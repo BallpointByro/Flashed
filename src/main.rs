@@ -1,8 +1,15 @@
 // NOTES
 // Use `use rand::RngExt;`
 
+use iced::alignment::Horizontal;
 use iced::widget::{button, container, float, stack, text, text_editor, text_input};
 use iced::{Element, Length, Size, Vector, window};
+// For random number (card choosing)
+use rand::RngExt;
+use rfd::FileDialog;
+use serde::Deserialize;
+use std::collections::HashMap;
+use std::fs;
 
 pub fn main() -> iced::Result {
     iced::application(State::default, update, view)
@@ -17,14 +24,36 @@ pub fn main() -> iced::Result {
 
 struct State {
     subject: String,
+    index_directory: String,
+    showing_question: bool,
+    current_card: Option<Card>,
 }
 
 impl Default for State {
     fn default() -> Self {
         Self {
             subject: String::new(),
+            index_directory: String::new(),
+            showing_question: true,
+            current_card: None,
         }
     }
+}
+
+#[derive(Debug, Deserialize)]
+struct FlashcardIndex {
+    subjects: HashMap<String, Subject>,
+}
+
+#[derive(Debug, Deserialize)]
+struct Subject {
+    cards: Vec<Card>,
+}
+
+#[derive(Debug, Clone, Deserialize)]
+struct Card {
+    question: String,
+    answer: String,
 }
 
 #[derive(Debug, Clone)]
@@ -32,16 +61,81 @@ enum Message {
     SubjectChanged(String),
     NextCardClicked,
     FlipCardClicked,
+    SearchClicked,
 }
 
 fn update(state: &mut State, message: Message) {
     match message {
-        Message::SubjectChanged(new_text) => state.subject = new_text,
-        Message::NextCardClicked => {
-            println!("Next Card Clicked!");
+        Message::SubjectChanged(new_text) => {
+            state.subject = new_text;
         }
+
+        Message::NextCardClicked => {
+            if state.index_directory.is_empty() {
+                println!("Please select an index.json file first");
+                return;
+            }
+
+            let contents = match fs::read_to_string(&state.index_directory) {
+                Ok(contents) => contents,
+                Err(error) => {
+                    println!("Could not read file: {}", error);
+                    return;
+                }
+            };
+
+            let index = match serde_json::from_str::<FlashcardIndex>(&contents) {
+                Ok(index) => index,
+                Err(error) => {
+                    println!("Could not parse JSON: {}", error);
+                    return;
+                }
+            };
+
+            let subject_key = state.subject.trim().to_uppercase();
+
+            if subject_key.is_empty() {
+                println!("Please enter a subject");
+                return;
+            }
+
+            match index.subjects.get(&subject_key) {
+                Some(subject) => {
+                    if subject.cards.is_empty() {
+                        println!("No cards found for {}", subject_key);
+                        state.current_card = None;
+                    } else {
+                        let card_index = rand::rng().random_range(0..subject.cards.len());
+
+                        state.current_card = Some(subject.cards[card_index].clone());
+                        state.showing_question = true;
+                    }
+                }
+                None => {
+                    println!("No subject found for {}", subject_key);
+                    state.current_card = None;
+                }
+            }
+        }
+
         Message::FlipCardClicked => {
-            println!("Flip Card Clicked!");
+            if state.current_card.is_some() {
+                state.showing_question = !state.showing_question;
+            }
+        }
+
+        Message::SearchClicked => {
+            println!("Search `index.json` clicked");
+
+            if let Some(file) = FileDialog::new()
+                .set_directory("~")
+                .add_filter("JSON", &["json"])
+                .pick_file()
+            {
+                state.index_directory = file.to_string_lossy().into_owned();
+            }
+
+            println!("The index.json: {}", state.index_directory);
         }
     }
 }
@@ -63,18 +157,49 @@ fn view(state: &State) -> Element<'_, Message> {
         2.0,
     );
 
-    // So the user can get a new card
     let next_card_button = place_at(
         button("Next Card").on_press(Message::NextCardClicked),
         2.0,
         325.0,
     );
 
-    // So the user can get see the answer/question
     let flip_card_button = place_at(
         button("Flip Card").on_press(Message::FlipCardClicked),
         550.0,
         325.0,
+    );
+
+    let search_index_button = place_at(
+        button("Search").on_press(Message::SearchClicked),
+        305.0,
+        2.0,
+    );
+
+    let card_text = match &state.current_card {
+        Some(card) => {
+            if state.showing_question {
+                card.question.as_str()
+            } else {
+                card.answer.as_str()
+            }
+        }
+        None => "Select a subject, then click Next Card",
+    };
+
+    let card_display = place_at(
+        container(
+            text(card_text)
+                .size(20)
+                .width(Length::Fill)
+                .align_x(Horizontal::Center),
+        )
+        .width(Length::Fixed(500.0))
+        .height(Length::Fixed(220.0))
+        .padding(24)
+        .center_x(Length::Fill)
+        .center_y(Length::Fill),
+        0.0,
+        0.0,
     );
 
     stack![
@@ -82,6 +207,8 @@ fn view(state: &State) -> Element<'_, Message> {
         subject_entry,
         flip_card_button,
         next_card_button,
+        search_index_button,
+        card_display,
     ]
     .into()
 }
