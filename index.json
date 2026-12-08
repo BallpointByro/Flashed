@@ -1,18 +1,26 @@
 {
   "subjects": {
     "ENGLISH": {
-      "cards": {
-        "1": {
+      "cards": [
+        {
           "question": "I don't play ____",
           "answer": "I don't play `golf`. \nThis means Inspector Goole doesn't mingle with the upper classes"
         }
-      }
+      ]
     },
     "SCIENCE": {
       "cards": [
         {
-          "question": "What is the chemical symbol for Sodium Hypobromite",
-          "answer": "NaBrO"
+          "question": "(BIOLOGY) What is transpiration?",
+          "answer": "The loss of water from a plant, often by diffusion through the stomata in the leaf cells"
+        },
+        {
+          "question": "(BIOLOGY) What is a transpiration stream?",
+          "answer": "The constant movement of water and minerals in and out of a plant though the Xylem.\nIn through the Root Hair Cells, out via the Stomata."
+        },
+        {
+          "question": "(BIOLOGY) What is translocation?",
+          "answer": "Translocation is the movement of dissolved sugars through the Phloem."
         }
       ]
     }
