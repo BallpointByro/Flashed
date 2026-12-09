@@ -1,6 +1,7 @@
 // NOTES
 // Use `use rand::RngExt;`
 
+// Imports
 use iced::alignment::Horizontal;
 use iced::widget::{button, container, float, stack, text, text_input};
 use iced::{Element, Length, Size, Vector, window};
@@ -127,6 +128,9 @@ fn update(state: &mut State, message: Message) {
         Message::SearchClicked => {
             println!("Search `index.json` clicked");
 
+            // #1 may resolve here
+            // Possible fix? Switch from `.add_filter("JSON", &["json"])` to `.add_filter("json", &["json"])`
+            // But I don't know rust so idk
             if let Some(file) = FileDialog::new()
                 .set_directory("~")
                 .add_filter("JSON", &["json"])
