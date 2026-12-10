@@ -132,13 +132,9 @@ fn update(state: &mut State, message: Message) {
             // Possible fix? Switch from `.add_filter("JSON", &["json"])` to `.add_filter("json", &["json"])`
             // But I don't know rust so idk
             // May need to clear fields (remove `.add_filter()`)
-            // Incase this doesn't work~ uWu 
+            // Incase this doesn't work~ uWu
             // .add_filter("JSON", &["json"])
-            if let Some(file) = FileDialog::new()
-                .set_directory("~")
-                .add_filter("JSON", &["json"])
-                .pick_file()
-            {
+            if let Some(file) = FileDialog::new().set_directory("~").pick_file() {
                 state.index_directory = file.to_string_lossy().into_owned();
             }
 
