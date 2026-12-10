@@ -128,7 +128,7 @@ fn update(state: &mut State, message: Message) {
         Message::SearchClicked => {
             println!("Search `index.json` clicked");
 
-            // #1 may resolve here
+            // #1 may resolve here.
             // Possible fix? Switch from `.add_filter("JSON", &["json"])` to `.add_filter("json", &["json"])`
             // But I don't know rust so idk
             // May need to clear fields (remove `.add_filter()`)
