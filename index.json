@@ -3,9 +3,13 @@
     "ENGLISH": {
       "cards": [
         {
-          "question": "I don't play ____",
+          "question": "(AN INSPECTOR CALLS) I don't play ____",
           "answer": "I don't play `golf`. \nThis means Inspector Goole doesn't mingle with the upper classes"
-        }
+        },
+	{
+	  "question": "(CHRISTMAS CAROL) If they had better ___ then they had better do it, and decrease the _______ population!",
+	  "answer": "If they had better `die` then they had better do it, and decrease the `surplus` population! \nThis reinforces Scrooges' opinion on Malthiusian ethics - in which those who are percieved as 'poor' aren't worth spending money on"
+	}
       ]
     },
     "SCIENCE": {
