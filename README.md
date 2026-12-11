@@ -1,6 +1,10 @@
 # Flashed
 Do **YOU** need to revise, but cannot be bothered to make flashcards, which is way too time consuming? FEAR NO LONGER! Flashed is a flashcard maker and using tool made for those who need to revise, but cannot get round to buying lots of paper, cutting them into little rectangles, and then writing on all sides! FEAR NO LONGER! The way that Flashed works is by you have two buttons, "New Card", and "Flip Card". It is really that simple! To add new cards, all you need to do is edit the easy to use JSON, of which editing instructions are already in there.
 
+<br />
+
+For an example on how to use the JSON properly, see [index.json](https://github.com/BallpointByro/Flashed/blob/main/index.json).
+
 ## Current limitations
 Given that this is a fairly new piece of software, do expect the odd bug or two. However, soon to come, I am hoping to add:
 - The ability to edit the JSON without having to enter the file (probably going to involve Python)
