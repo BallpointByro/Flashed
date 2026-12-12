@@ -1,7 +1,11 @@
 [package]
-name = "Flashed"
-version = "1.0.5"
+name = "flashed"
+version = "1.0.7"
 edition = "2024"
+
+[[bin]]
+name = "flashed"
+path = "src/main.rs"
 
 [dependencies]
 iced = "0.14.0"
