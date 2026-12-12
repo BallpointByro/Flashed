@@ -1,11 +1,9 @@
 // NOTES
 // Use `use rand::RngExt;`
 
-// Imports
 use iced::alignment::Horizontal;
-use iced::widget::{button, container, float, stack, text, text_input};
-use iced::{Element, Length, Size, Vector, window};
-// For random number (card choosing)
+use iced::widget::{button, container, float, pick_list, stack, text};
+use iced::{window, Element, Length, Size, Vector};
 use rand::RngExt;
 use rfd::FileDialog;
 use serde::Deserialize;
@@ -24,7 +22,8 @@ pub fn main() -> iced::Result {
 }
 
 struct State {
-    subject: String,
+    subject: Option<String>,
+    subjects: Vec<String>,
     index_directory: String,
     showing_question: bool,
     current_card: Option<Card>,
@@ -33,7 +32,8 @@ struct State {
 impl Default for State {
     fn default() -> Self {
         Self {
-            subject: String::new(),
+            subject: None,
+            subjects: Vec::new(),
             index_directory: String::new(),
             showing_question: true,
             current_card: None,
@@ -59,7 +59,7 @@ struct Card {
 
 #[derive(Debug, Clone)]
 enum Message {
-    SubjectChanged(String),
+    SubjectSelected(String),
     NextCardClicked,
     FlipCardClicked,
     SearchClicked,
@@ -67,8 +67,10 @@ enum Message {
 
 fn update(state: &mut State, message: Message) {
     match message {
-        Message::SubjectChanged(new_text) => {
-            state.subject = new_text;
+        Message::SubjectSelected(subject) => {
+            state.subject = Some(subject);
+            state.current_card = None;
+            state.showing_question = true;
         }
 
         Message::NextCardClicked => {
@@ -93,21 +95,18 @@ fn update(state: &mut State, message: Message) {
                 }
             };
 
-            let subject_key = state.subject.trim().to_uppercase();
-
-            if subject_key.is_empty() {
-                println!("Please enter a subject");
+            let Some(subject_key) = state.subject.as_deref() else {
+                println!("Please select a subject");
                 return;
-            }
+            };
 
-            match index.subjects.get(&subject_key) {
+            match index.subjects.get(subject_key) {
                 Some(subject) => {
                     if subject.cards.is_empty() {
                         println!("No cards found for {}", subject_key);
                         state.current_card = None;
                     } else {
                         let card_index = rand::rng().random_range(0..subject.cards.len());
-
                         state.current_card = Some(subject.cards[card_index].clone());
                         state.showing_question = true;
                     }
@@ -126,19 +125,36 @@ fn update(state: &mut State, message: Message) {
         }
 
         Message::SearchClicked => {
-            println!("Search `index.json` clicked");
-
-            // #1 may resolve here.
-            // Possible fix? Switch from `.add_filter("JSON", &["json"])` to `.add_filter("json", &["json"])`
-            // But I don't know rust so idk
-            // May need to clear fields (remove `.add_filter()`)
-            // Incase this doesn't work~ uWu
-            // .add_filter("JSON", &["json"])
             if let Some(file) = FileDialog::new().set_directory("~").pick_file() {
-                state.index_directory = file.to_string_lossy().into_owned();
-            }
+                let path = file.to_string_lossy().into_owned();
 
-            println!("The index.json: {}", state.index_directory);
+                let contents = match fs::read_to_string(&path) {
+                    Ok(contents) => contents,
+                    Err(error) => {
+                        println!("Could not read file: {}", error);
+                        return;
+                    }
+                };
+
+                let index = match serde_json::from_str::<FlashcardIndex>(&contents) {
+                    Ok(index) => index,
+                    Err(error) => {
+                        println!("Could not parse JSON: {}", error);
+                        return;
+                    }
+                };
+
+                let mut subjects: Vec<String> = index.subjects.keys().cloned().collect();
+                subjects.sort();
+
+                state.index_directory = path;
+                state.subjects = subjects;
+                state.subject = None;
+                state.current_card = None;
+                state.showing_question = true;
+
+                println!("Loaded index: {}", state.index_directory);
+            }
         }
     }
 }
@@ -152,16 +168,17 @@ fn place_at<'a>(widget: impl Into<Element<'a, Message>>, x: f32, y: f32) -> Elem
 fn view(state: &State) -> Element<'_, Message> {
     let background = container("").width(Length::Fill).height(Length::Fill);
 
-    // Version control
-    // "d": Development/Testing Build
-    // "r": Release Build
     let version = "0.1d";
     let version_text = place_at(text(version), 600.0, 5.0);
 
-    let subject_entry = place_at(
-        text_input("Subject to revise", &state.subject)
-            .on_input(Message::SubjectChanged)
-            .width(300),
+    let subject_picker = place_at(
+        pick_list(
+            state.subjects.clone(),
+            state.subject.as_ref(),
+            Message::SubjectSelected,
+        )
+        .placeholder("Choose a subject")
+        .width(300),
         2.0,
         2.0,
     );
@@ -185,14 +202,9 @@ fn view(state: &State) -> Element<'_, Message> {
     );
 
     let card_text = match &state.current_card {
-        Some(card) => {
-            if state.showing_question {
-                card.question.as_str()
-            } else {
-                card.answer.as_str()
-            }
-        }
-        None => "Select a subject, then click Next Card",
+        Some(card) if state.showing_question => card.question.as_str(),
+        Some(card) => card.answer.as_str(),
+        None => "Choose a subject, then click Next Card",
     };
 
     let card_display = place_at(
@@ -214,7 +226,7 @@ fn view(state: &State) -> Element<'_, Message> {
     stack![
         background,
         version_text,
-        subject_entry,
+        subject_picker,
         flip_card_button,
         next_card_button,
         search_index_button,
