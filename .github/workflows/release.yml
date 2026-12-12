@@ -28,12 +28,18 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: Install Rust
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.target }}
+
       - name: Install Linux build dependencies
         if: runner.os == 'Linux'
         run: |
           sudo apt-get update
           sudo apt-get install -y \
             pkg-config \
+            libgtk-3-dev \
             libasound2-dev \
             libudev-dev \
             libx11-dev \
@@ -44,25 +50,23 @@ jobs:
             libxrandr-dev \
             libwayland-dev
 
-      - uses: dtolnay/rust-toolchain@stable
-        with:
-          targets: ${{ matrix.target }}
-
       - name: Build
-        run: cargo build --locked --release --target ${{ matrix.target }}
+        run: cargo build --release --target ${{ matrix.target }}
 
-      - name: Package Linux and macOS binary
-        if: runner.os != 'Windows'
+      - name: Package Linux binary
+        if: runner.os == 'Linux'
         shell: bash
         run: |
-          BINARY_PATH="target/${{ matrix.target }}/release/flashed"
+          test -f "target/${{ matrix.target }}/release/flashed"
+          tar -C "target/${{ matrix.target }}/release" \
+            -czf "flashed-${{ matrix.target }}.tar.gz" \
+            flashed
 
-          if [ ! -f "$BINARY_PATH" ]; then
-            echo "Expected executable not found: $BINARY_PATH"
-            ls -la "target/${{ matrix.target }}/release"
-            exit 1
-          fi
-
+      - name: Package macOS binary
+        if: runner.os == 'macOS'
+        shell: bash
+        run: |
+          test -f "target/${{ matrix.target }}/release/flashed"
           tar -C "target/${{ matrix.target }}/release" \
             -czf "flashed-${{ matrix.target }}.tar.gz" \
             flashed
@@ -71,19 +75,17 @@ jobs:
         if: runner.os == 'Windows'
         shell: pwsh
         run: |
-          $binaryPath = "target/${{ matrix.target }}/release/flashed.exe"
-
-          if (-not (Test-Path $binaryPath)) {
-            Write-Host "Expected executable not found: $binaryPath"
+          $binary = "target/${{ matrix.target }}/release/flashed.exe"
+          if (-not (Test-Path $binary)) {
             Get-ChildItem "target/${{ matrix.target }}/release"
-            throw "Windows executable was not built"
+            throw "flashed.exe was not built"
           }
-
           Compress-Archive `
-            -Path $binaryPath `
+            -Path $binary `
             -DestinationPath "flashed-${{ matrix.target }}.zip"
 
-      - uses: actions/upload-artifact@v4
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
         with:
           name: flashed-${{ matrix.target }}
           path: flashed-${{ matrix.target }}.*
