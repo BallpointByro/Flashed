@@ -3,13 +3,61 @@
     "ENGLISH": {
       "cards": [
         {
-          "question": "(AN INSPECTOR CALLS) I don't play ____",
-          "answer": "I don't play `golf`. \nThis means Inspector Goole doesn't mingle with the upper classes"
+          "question": "(An Inspector Calls) I don't play ____",
+          "answer": "I don't play `golf`. \nThis means Inspector Goole doesn't mingle with the upper classes."
         },
-		{
-			"question": "(CHRISTMAS CAROL) If they had better ___ then they had better do it, and decrease the _______ population!",
-			"answer": "If they had better `die` then they had better do it, and decrease the `surplus` population! \nThis reinforces Scrooges' opinion on Malthiusian ethics - in which those who are percieved as 'poor' aren't worth spending money on"
-		}
+        {
+          "question": "(An Inspector Calls) We are members of one ____. We are responsible for ____ ____",
+          "answer": "We are members of one `body`. We are responsible for `each other`. \nInspector Goole's final warning delivers Priestley's core socialist message about collective responsibility."
+        },
+        {
+          "question": "(An Inspector Calls) Unsinkable, absolutely ____",
+          "answer": "Unsinkable, absolutely `unsinkable`. \nDramatic irony used by Priestley to show Arthur Birling's arrogance and make the audience distrust his capitalist views."
+        },
+        {
+          "question": "(An Inspector Calls) But these girls aren't cheap ____ - they're ____",
+          "answer": "But these girls aren't cheap `labour` - they're `people`. \nSheila challenges her father's capitalist view of workers, showing the younger generation is willing to change."
+        },
+        {
+          "question": "(An Inspector Calls) Public men, Mr Birling, have ____ as well as ____",
+          "answer": "Public men, Mr Birling, have `responsibilities` as well as `privileges`. \nThe Inspector highlights that social status and wealth come with a moral duty to protect vulnerable people."
+        },
+        {
+          "question": "(A Christmas Carol) Mankind was my ____",
+          "answer": "Mankind was my `business`. \nJacob Marley warns Scrooge that human welfare and charity matter far more than financial profit."
+        },
+        {
+          "question": "(A Christmas Carol) Are there no ____? Are there no ____?",
+          "answer": "Are there no `prisons`? Are there no `workhouses`? \nShows Scrooge's cold attitude toward the poor at the start, which the Ghost of Christmas Present later uses against him."
+        },
+        {
+          "question": "(A Christmas Carol) If they would rather die they had better do it, and decrease the ____ ____",
+          "answer": "If they would rather die they had better do it, and decrease the `surplus population`. \nReflects Malthusian ideas about overpopulation and highlights Victorian upper-class cruelty."
+        },
+        {
+          "question": "(A Christmas Carol) Solitary as an ____",
+          "answer": "Solitary as an `oyster`. \nA simile showing Scrooge is closed off from society, though it hints that something valuable may still be hidden inside."
+        },
+        {
+          "question": "(A Christmas Carol) I will honour ____ in my heart, and try to keep it all the ____",
+          "answer": "I will honour `Christmas` in my heart, and try to keep it all the `year`. \nShows Scrooge's complete redemption and commitment to generosity in Stave 5."
+        },
+        {
+          "question": "(Macbeth) Look like th' innocent flower, but be the ____ under't",
+          "answer": "Look like th' innocent flower, but be the `serpent` under't. \nLady Macbeth urges Macbeth to hide his murderous plans behind a welcoming appearance."
+        },
+        {
+          "question": "(Macbeth) Will all great Neptune's ocean wash this ____ clean from my hand?",
+          "answer": "Will all great Neptune's ocean wash this `blood` clean from my hand? \nShows Macbeth's immediate, overwhelming guilt after murdering King Duncan."
+        },
+        {
+          "question": "(Macbeth) Fair is ____, and ____ is fair",
+          "answer": "Fair is `foul`, and `foul` is fair. \nSpoken by the Witches to establish the theme of deception and moral inversion throughout the play."
+        },
+        {
+          "question": "(Macbeth) Out, damned ____! out, I say!",
+          "answer": "Out, damned `spot`! out, I say! \nReveals Lady Macbeth's psychological breakdown and inescapable guilt while sleepwalking in Act 5."
+        }
       ]
     },
     "SCIENCE": {
@@ -25,8 +73,128 @@
         {
           "question": "(BIOLOGY) What is translocation?",
           "answer": "Translocation is the movement of dissolved sugars through the Phloem."
+        },
+        {
+          "question": "(BIOLOGY) What is the word equation for aerobic respiration?",
+          "answer": "Glucose + Oxygen -> Carbon Dioxide + Water (+ Energy).\nTakes place continuously in the mitochondria of plant and animal cells."
+        },
+        {
+          "question": "(BIOLOGY) What is homeostasis?",
+          "answer": "The regulation of the internal conditions of a cell or organism to maintain optimum conditions for function in response to internal and external changes."
+        },
+        {
+          "question": "(CHEMISTRY) What is an exothermic reaction?",
+          "answer": "A reaction that transfers energy to the surroundings, causing the temperature of the surroundings to increase.\nExamples include combustion and neutralisation."
+        },
+        {
+          "question": "(CHEMISTRY) What is the difference between ionic and covalent bonding?",
+          "answer": "Ionic bonding involves the transfer of electrons between metals and non-metals. Covalent bonding involves the sharing of pairs of electrons between non-metals."
+        },
+        {
+          "question": "(PHYSICS) What is the equation linking force, mass, and acceleration?",
+          "answer": "Force (N) = Mass (kg) x Acceleration (m/s^2).\nThis represents Newton's Second Law of Motion."
+        },
+        {
+          "question": "(PHYSICS) What is the difference between scalar and vector quantities?",
+          "answer": "Scalar quantities have magnitude only (e.g. speed, mass). Vector quantities have both magnitude and direction (e.g. velocity, force)."
+        }
+      ]
+    },
+    "PHOTOGRAPHY": {
+      "cards": [
+        {
+          "question": "What are the three elements of the Exposure Triangle?",
+          "answer": "`Aperture`, `Shutter Speed`, and `ISO`.\nBalancing these three controls how light or dark an image is, alongside depth of field and motion blur."
+        },
+        {
+          "question": "How does Aperture affect depth of field?",
+          "answer": "A wide aperture (low f-stop like f/1.8) creates a `shallow depth of field` (blurred background). A narrow aperture (high f-stop like f/16) creates a `deep depth of field` (everything in focus)."
+        },
+        {
+          "question": "What is the Rule of Thirds?",
+          "answer": "A compositional guideline dividing an image into a 3x3 grid.\nPlacing key subjects along the lines or intersections creates a more balanced and engaging photograph."
+        },
+        {
+          "question": "What is the effect of a fast vs. slow Shutter Speed?",
+          "answer": "A fast shutter speed (e.g. 1/1000s) `freezes motion`. A slow shutter speed (e.g. 1/15s) creates `motion blur` or light trails."
+        },
+        {
+          "question": "What are the four GCSE Assessment Objectives (AO1–AO4)?",
+          "answer": "AO1: Develop ideas through artist research.\nAO2: Refine work by experimenting with media and techniques.\nAO3: Record ideas and observations (photoshoots and annotations).\nAO4: Present a personal and meaningful final outcome."
+        }
+      ]
+    },
+    "COMPUTER SCIENCE": {
+      "cards": [
+        {
+          "question": "What is the purpose of the CPU and what is the FDE cycle?",
+          "answer": "The CPU processes data and instructions.\nIt runs the `Fetch-Decode-Execute` cycle: fetching an instruction from RAM, decoding it in the Control Unit, and executing it via the ALU."
+        },
+        {
+          "question": "What is the difference between RAM and ROM?",
+          "answer": "`RAM` is volatile memory storing currently running programs and data.\n`ROM` is non-volatile memory storing the bootstrap/BIOS needed to start the computer."
+        },
+        {
+          "question": "What are the three basic programming constructs?",
+          "answer": "`Sequence` (running code line by line), `Selection` (making decisions with IF/ELSE), and `Iteration` (repeating code with FOR/WHILE loops)."
+        },
+        {
+          "question": "What is the difference between lossy and lossless compression?",
+          "answer": "`Lossy` permanently removes data to reduce file size (e.g. JPEG, MP3).\n`Lossless` reduces file size without losing any original data so it can be perfectly restored (e.g. PNG, ZIP)."
+        },
+        {
+          "question": "How does a firewall protect a network?",
+          "answer": "A firewall monitors incoming and outgoing network traffic and blocks unauthorised access based on a set of security rules."
+        }
+      ]
+    },
+    "GRAPHIC DESIGN": {
+      "cards": [
+        {
+          "question": "What is the difference between Serif and Sans-Serif typography?",
+          "answer": "`Serif` fonts have small decorative strokes at the ends of letters (traditional, formal). `Sans-Serif` fonts do not have these strokes (modern, clean, easy to read on screens)."
+        },
+        {
+          "question": "What is the difference between RGB and CMYK colour modes?",
+          "answer": "`RGB` (Red, Green, Blue) is an additive colour model used for digital screens.\n`CMYK` (Cyan, Magenta, Yellow, Key/Black) is a subtractive ink model used for commercial printing."
+        },
+        {
+          "question": "What is the difference between Raster (Bitmap) and Vector graphics?",
+          "answer": "Raster images are made of pixels and lose quality when scaled up (e.g. Photoshop). Vector images use mathematical paths and can scale infinitely without pixelation (e.g. Illustrator)."
+        },
+        {
+          "question": "What is Kerning, Tracking, and Leading in typography?",
+          "answer": "Kerning is the space between two individual letters.\nTracking is the uniform spacing across a whole word or block of text.\nLeading is the vertical space between lines of text."
+        },
+        {
+          "question": "Why is negative space (white space) important in layout design?",
+          "answer": "Negative space prevents overcrowding, improves readability, and draws the viewer's eye directly to the focal point of the design."
+        }
+      ]
+    },
+    "BUSINESS": {
+      "cards": [
+        {
+          "question": "What is the difference between Limited and Unlimited Liability?",
+          "answer": "Unlimited liability (sole traders, partnerships) means owners are personally responsible for all business debts.\nLimited liability (Ltd, Plc) means shareholders only risk losing the money they invested."
+        },
+        {
+          "question": "What are the 4 Ps of the Marketing Mix?",
+          "answer": "Product, Price, Place, and Promotion.\nBusinesses balance these four elements to meet customer needs and beat competitors."
+        },
+        {
+          "question": "What is the formula for Revenue, Total Costs, and Profit?",
+          "answer": "Revenue = Selling Price x Quantity Sold.\nTotal Costs = Fixed Costs + Variable Costs.\nProfit = Total Revenue - Total Costs."
+        },
+        {
+          "question": "What is the difference between Cash Flow and Profit?",
+          "answer": "Cash flow is the movement of money into and out of a business over time (used to pay day-to-day bills).\nProfit is the financial surplus left over once all costs are subtracted from revenue."
+        },
+        {
+          "question": "What is Primary vs. Secondary Market Research?",
+          "answer": "Primary research is gathering new, first-hand data directly from customers (e.g. surveys, focus groups).\nSecondary research uses existing data already published (e.g. government statistics, competitor websites)."
         }
       ]
     }
-  }
+    }
 }
