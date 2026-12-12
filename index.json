@@ -4,59 +4,147 @@
       "cards": [
         {
           "question": "(An Inspector Calls) I don't play ____",
-          "answer": "I don't play `golf`. \nThis means Inspector Goole doesn't mingle with the upper classes."
+          "answer": "I don't play `golf`.\nShows Inspector Goole does not mingle with the upper classes and rejects their elitist social circles."
         },
         {
           "question": "(An Inspector Calls) We are members of one ____. We are responsible for ____ ____",
-          "answer": "We are members of one `body`. We are responsible for `each other`. \nInspector Goole's final warning delivers Priestley's core socialist message about collective responsibility."
+          "answer": "We are members of one `body`. We are responsible for `each other`.\nInspector Goole's final speech delivers Priestley's core socialist message of collective social responsibility."
         },
         {
           "question": "(An Inspector Calls) Unsinkable, absolutely ____",
-          "answer": "Unsinkable, absolutely `unsinkable`. \nDramatic irony used by Priestley to show Arthur Birling's arrogance and make the audience distrust his capitalist views."
+          "answer": "Unsinkable, absolutely `unsinkable`.\nDramatic irony used by Priestley to expose Arthur Birling's arrogance and make the audience distrust his capitalist predictions."
         },
         {
           "question": "(An Inspector Calls) But these girls aren't cheap ____ - they're ____",
-          "answer": "But these girls aren't cheap `labour` - they're `people`. \nSheila challenges her father's capitalist view of workers, showing the younger generation is willing to change."
+          "answer": "But these girls aren't cheap `labour` - they're `people`.\nSheila challenges her father's capitalist view of workers, showing the younger generation's capacity for empathy and change."
         },
         {
           "question": "(An Inspector Calls) Public men, Mr Birling, have ____ as well as ____",
-          "answer": "Public men, Mr Birling, have `responsibilities` as well as `privileges`. \nThe Inspector highlights that social status and wealth come with a moral duty to protect vulnerable people."
+          "answer": "Public men, Mr Birling, have `responsibilities` as well as `privileges`.\nThe Inspector highlights that wealth and social status carry a moral obligation to protect vulnerable people."
+        },
+        {
+          "question": "(An Inspector Calls) Fire and ____ and ____",
+          "answer": "Fire and `blood` and `anguish`.\nBiblical imagery used by the Inspector to foreshadow World War I and warn of the violent consequences of ignoring social responsibility."
+        },
+        {
+          "question": "(An Inspector Calls) A man has to mind his own ____ and look after ____ and his own",
+          "answer": "A man has to mind his own `business` and look after `himself` and his own.\nSummarises Arthur Birling's individualistic capitalist philosophy, immediately interrupted by the Inspector's arrival."
+        },
+        {
+          "question": "(An Inspector Calls) You're not the kind of father a chap could go to when he's in ____",
+          "answer": "You're not the kind of father a chap could go to when he's in `trouble`.\nEric exposes the emotional distance and hypocrisy behind the Birling family's respectable facade."
+        },
+        {
+          "question": "(An Inspector Calls) Girls of that ____",
+          "answer": "Girls of that `class`.\nMrs Birling's dismissive phrase reveals her upper-class snobbery and prejudice against working-class women."
+        },
+        {
+          "question": "(An Inspector Calls) Each of you helped to ____ her. Remember that. Never ____ it",
+          "answer": "Each of you helped to `kill` her. Remember that. Never `forget` it.\nImperative verbs emphasize shared guilt across every member of the Birling family."
         },
         {
           "question": "(A Christmas Carol) Mankind was my ____",
-          "answer": "Mankind was my `business`. \nJacob Marley warns Scrooge that human welfare and charity matter far more than financial profit."
+          "answer": "Mankind was my `business`.\nJacob Marley warns Scrooge that human welfare, charity, and mercy matter far more than financial profit."
         },
         {
           "question": "(A Christmas Carol) Are there no ____? Are there no ____?",
-          "answer": "Are there no `prisons`? Are there no `workhouses`? \nShows Scrooge's cold attitude toward the poor at the start, which the Ghost of Christmas Present later uses against him."
+          "answer": "Are there no `prisons`? Are there no `workhouses`?\nShows Scrooge's cold attitude toward the poor in Stave 1, which the Ghost of Christmas Present later turns back against him."
         },
         {
           "question": "(A Christmas Carol) If they would rather die they had better do it, and decrease the ____ ____",
-          "answer": "If they would rather die they had better do it, and decrease the `surplus population`. \nReflects Malthusian ideas about overpopulation and highlights Victorian upper-class cruelty."
+          "answer": "If they would rather die they had better do it, and decrease the `surplus population`.\nReflects Thomas Malthus's economic theories on overpopulation and critiques Victorian upper-class cruelty."
         },
         {
           "question": "(A Christmas Carol) Solitary as an ____",
-          "answer": "Solitary as an `oyster`. \nA simile showing Scrooge is closed off from society, though it hints that something valuable may still be hidden inside."
+          "answer": "Solitary as an `oyster`.\nA simile showing Scrooge is closed off from society, though hinting that something valuable may still be hidden inside."
+        },
+        {
+          "question": "(A Christmas Carol) Hard and sharp as ____",
+          "answer": "Hard and sharp as `flint`.\nDescribes Scrooge's cold, unforgiving personality while subtly hinting that a spark of warmth can still be struck from him."
+        },
+        {
+          "question": "(A Christmas Carol) I wear the ____ I forged in ____",
+          "answer": "I wear the `chain` I forged in `life`.\nMarley's metaphor symbolises how greed, selfishness, and materialism trap a person's soul."
+        },
+        {
+          "question": "(A Christmas Carol) This boy is ____. This girl is ____. Beware them both",
+          "answer": "This boy is `Ignorance`. This girl is `Want`. Beware them both.\nAllegorical children beneath the Ghost of Christmas Present's robe representing society's neglect of education and poverty."
+        },
+        {
+          "question": "(A Christmas Carol) God bless us, ____ ____!",
+          "answer": "God bless us, `every` `one`!\nTiny Tim's famous line embodies Christian charity, gratitude, and hope despite poverty and illness."
         },
         {
           "question": "(A Christmas Carol) I will honour ____ in my heart, and try to keep it all the ____",
-          "answer": "I will honour `Christmas` in my heart, and try to keep it all the `year`. \nShows Scrooge's complete redemption and commitment to generosity in Stave 5."
-        },
-        {
-          "question": "(Macbeth) Look like th' innocent flower, but be the ____ under't",
-          "answer": "Look like th' innocent flower, but be the `serpent` under't. \nLady Macbeth urges Macbeth to hide his murderous plans behind a welcoming appearance."
-        },
-        {
-          "question": "(Macbeth) Will all great Neptune's ocean wash this ____ clean from my hand?",
-          "answer": "Will all great Neptune's ocean wash this `blood` clean from my hand? \nShows Macbeth's immediate, overwhelming guilt after murdering King Duncan."
+          "answer": "I will honour `Christmas` in my heart, and try to keep it all the `year`.\nDemonstrates Scrooge's complete moral redemption and commitment to generosity in Stave 5."
         },
         {
           "question": "(Macbeth) Fair is ____, and ____ is fair",
-          "answer": "Fair is `foul`, and `foul` is fair. \nSpoken by the Witches to establish the theme of deception and moral inversion throughout the play."
+          "answer": "Fair is `foul`, and `foul` is fair.\nSpoken by the Witches in Act 1 Scene 1 to establish the theme of deception and moral inversion."
+        },
+        {
+          "question": "(Macbeth) Stars, hide your fires; Let not light see my ____ and ____ desires",
+          "answer": "Stars, hide your fires; Let not light see my `black` and `deep` desires.\nShows Macbeth recognising that his ambition to become king is sinful and must be hidden from heaven."
+        },
+        {
+          "question": "(Macbeth) Look like th' innocent flower, but be the ____ under't",
+          "answer": "Look like th' innocent flower, but be the `serpent` under't.\nLady Macbeth urges Macbeth to conceal his murderous intentions behind a welcoming appearance, echoing Biblical imagery."
+        },
+        {
+          "question": "(Macbeth) Unsex me ____, and fill me from the crown to the toe top-full of direst ____",
+          "answer": "Unsex me `here`, and fill me from the crown to the toe top-full of direst `cruelty`.\nLady Macbeth rejects traditional Jacobean femininity and calls on dark spirits to make her ruthless."
+        },
+        {
+          "question": "(Macbeth) I have no spur to prick the sides of my intent, but only ____ ____",
+          "answer": "I have no spur to prick the sides of my intent, but only `vaulting` `ambition`.\nMacbeth acknowledges that excessive ambition alone is driving him to regicide, which he knows will end in disaster."
+        },
+        {
+          "question": "(Macbeth) Will all great Neptune's ocean wash this ____ clean from my hand?",
+          "answer": "Will all great Neptune's ocean wash this `blood` clean from my hand?\nHyperbole showing Macbeth's immediate, overwhelming guilt after murdering King Duncan."
+        },
+        {
+          "question": "(Macbeth) O, full of ____ is my mind, dear wife!",
+          "answer": "O, full of `scorpions` is my mind, dear wife!\nMetaphor revealing Macbeth's paranoia and mental torment even after taking the throne."
         },
         {
           "question": "(Macbeth) Out, damned ____! out, I say!",
-          "answer": "Out, damned `spot`! out, I say! \nReveals Lady Macbeth's psychological breakdown and inescapable guilt while sleepwalking in Act 5."
+          "answer": "Out, damned `spot`! out, I say!\nReveals Lady Macbeth's psychological breakdown and inescapable guilt while sleepwalking in Act 5."
+        },
+        {
+          "question": "(Macbeth) Life's but a walking ____, a poor ____ that struts and frets his hour upon the stage",
+          "answer": "Life's but a walking `shadow`, a poor `player` that struts and frets his hour upon the stage.\nMacbeth's nihilistic soliloquy after Lady Macbeth's death shows his complete loss of meaning and hope."
+        },
+        {
+          "question": "(Power & Conflict - Ozymandias) Look on my Works, ye Mighty, and ____!",
+          "answer": "Look on my Works, ye Mighty, and `despair`!\nShelley uses irony to show that human political power is temporary compared to the power of nature and time."
+        },
+        {
+          "question": "(Power & Conflict - London) In every cry of every Man... The ____-forg'd ____ I hear",
+          "answer": "In every cry of every Man... The `mind`-forg'd `manacles` I hear.\nBlake criticises how institutions like the Church, monarchy, and government oppress people mentally and socially."
+        },
+        {
+          "question": "(Power & Conflict - Exposure) Our brains ache, in the merciless iced ____ winds that ____ us",
+          "answer": "Our brains ache, in the merciless iced `east` winds that `knive` us.\nWilfred Owen personifies the weather as the true enemy of WWI soldiers, contrasting with patriotic war propaganda."
+        },
+        {
+          "question": "(Power & Conflict - Remains) His bloody life in my ____ ____",
+          "answer": "His bloody life in my `bloody` `hands`.\nSimon Armitage uses repetition of 'bloody' and an allusion to Macbeth to convey haunting PTSD and guilt."
+        },
+        {
+          "question": "(Power & Conflict - Tissue) Paper that lets the ____ shine through, this is what could ____ things",
+          "answer": "Paper that lets the `light` shine through, this is what could `alter` things.\nImtiaz Dharker contrasts fragile paper with rigid human power structures, suggesting openness and humanity endure."
+        },
+        {
+          "question": "(English Language) What is the difference between a metaphor, simile, and personification?",
+          "answer": "`Simile`: compares two things using 'like' or 'as'.\n`Metaphor`: states one thing IS another for symbolic effect.\n`Personification`: gives human qualities or emotions to non-human objects or weather."
+        },
+        {
+          "question": "(English Language) What is pathetic fallacy?",
+          "answer": "Using the weather or environment to reflect the mood, atmosphere, or emotions of characters in a text."
+        },
+        {
+          "question": "(English Language) What is structural juxtaposition and cyclical structure?",
+          "answer": "`Juxtaposition`: placing two contrasting ideas, settings, or characters side by side.\n`Cyclical structure`: ending a text in a similar way or place to how it began."
         }
       ]
     },
@@ -64,39 +152,275 @@
       "cards": [
         {
           "question": "(BIOLOGY) What is transpiration?",
-          "answer": "The loss of water from a plant, often by diffusion through the stomata in the leaf cells"
+          "answer": "The loss of water vapour from a plant, mostly by evaporation and diffusion through the `stomata` in the leaves."
         },
         {
           "question": "(BIOLOGY) What is a transpiration stream?",
-          "answer": "The constant movement of water and minerals in and out of a plant though the Xylem.\nIn through the Root Hair Cells, out via the Stomata."
+          "answer": "The constant movement of water and mineral ions up a plant through the `Xylem`.\nEnters through Root Hair Cells and exits via the Stomata."
         },
         {
           "question": "(BIOLOGY) What is translocation?",
-          "answer": "Translocation is the movement of dissolved sugars through the Phloem."
+          "answer": "The movement of dissolved sugars (sucrose) through the `Phloem` from leaves to the rest of the plant."
         },
         {
-          "question": "(BIOLOGY) What is the word equation for aerobic respiration?",
-          "answer": "Glucose + Oxygen -> Carbon Dioxide + Water (+ Energy).\nTakes place continuously in the mitochondria of plant and animal cells."
+          "question": "(BIOLOGY) What are the differences between prokaryotic and eukaryotic cells?",
+          "answer": "`Eukaryotic` cells (plant, animal) have a membrane-bound nucleus.\n`Prokaryotic` cells (bacteria) are smaller and have no nucleus; their DNA floats freely as a single loop and plasmids."
         },
         {
-          "question": "(BIOLOGY) What is homeostasis?",
-          "answer": "The regulation of the internal conditions of a cell or organism to maintain optimum conditions for function in response to internal and external changes."
+          "question": "(BIOLOGY) What is the equation for magnification?",
+          "answer": "`Magnification = Image Size / Real Size`.\nRemember to convert units first (1 mm = 1000 micrometres)."
         },
         {
-          "question": "(CHEMISTRY) What is an exothermic reaction?",
-          "answer": "A reaction that transfers energy to the surroundings, causing the temperature of the surroundings to increase.\nExamples include combustion and neutralisation."
+          "question": "(BIOLOGY) Compare Diffusion, Osmosis, and Active Transport.",
+          "answer": "`Diffusion`: net movement of particles from high to low concentration (passive).\n`Osmosis`: diffusion of water across a partially permeable membrane from dilute to concentrated solution.\n`Active Transport`: movement against a concentration gradient using energy from respiration."
         },
         {
-          "question": "(CHEMISTRY) What is the difference between ionic and covalent bonding?",
-          "answer": "Ionic bonding involves the transfer of electrons between metals and non-metals. Covalent bonding involves the sharing of pairs of electrons between non-metals."
+          "question": "(BIOLOGY) How do enzymes work and why do they denature?",
+          "answer": "Enzymes are biological catalysts with a specific `active site` that fits a substrate (lock and key model).\nHigh temperatures or extreme pH break bonds, changing the active site shape so it `denatures`."
         },
         {
-          "question": "(PHYSICS) What is the equation linking force, mass, and acceleration?",
-          "answer": "Force (N) = Mass (kg) x Acceleration (m/s^2).\nThis represents Newton's Second Law of Motion."
+          "question": "(BIOLOGY) What is the word equation for Photosynthesis?",
+          "answer": "`Carbon Dioxide + Water -> Glucose + Oxygen` (using light energy absorbed by chlorophyll)."
         },
         {
-          "question": "(PHYSICS) What is the difference between scalar and vector quantities?",
-          "answer": "Scalar quantities have magnitude only (e.g. speed, mass). Vector quantities have both magnitude and direction (e.g. velocity, force)."
+          "question": "(BIOLOGY) Compare Aerobic and Anaerobic Respiration in animals.",
+          "answer": "`Aerobic`: Glucose + Oxygen -> Carbon Dioxide + Water (releases lots of energy).\n`Anaerobic`: Glucose -> Lactic Acid (incomplete breakdown, releases less energy, causes oxygen debt)."
+        },
+        {
+          "question": "(BIOLOGY) What is homeostasis and give three examples controlled in humans.",
+          "answer": "Maintaining a stable internal environment for optimum enzyme function.\nExamples: `blood glucose concentration`, `body temperature` (37°C), and `water levels`."
+        },
+        {
+          "question": "(BIOLOGY) How do Insulin and Glucagon control blood glucose?",
+          "answer": "When blood glucose is too high, the pancreas releases `Insulin` (cells absorb glucose and store it as glycogen).\nWhen too low, `Glucagon` converts glycogen back into glucose."
+        },
+        {
+          "question": "(BIOLOGY) Explain Natural Selection (Darwin's theory).",
+          "answer": "1. Genetic variation exists within a population due to mutations.\n2. Individuals with advantageous traits survive and reproduce.\n3. Beneficial alleles are passed to offspring over many generations."
+        },
+        {
+          "question": "(CHEMISTRY) Compare Ionic, Covalent, and Metallic bonding.",
+          "answer": "`Ionic`: transfer of electrons between metals and non-metals.\n`Covalent`: sharing of pairs of electrons between non-metals.\n`Metallic`: positive metal ions surrounded by a sea of delocalised electrons."
+        },
+        {
+          "question": "(CHEMISTRY) Why do ionic compounds conduct electricity only when molten or dissolved?",
+          "answer": "In a solid, ions are fixed in a giant lattice and cannot move.\nWhen molten or dissolved in water, the `ions are free to move` and carry electrical charge."
+        },
+        {
+          "question": "(CHEMISTRY) What is the formula for calculating moles from mass?",
+          "answer": "`Moles = Mass (g) / Relative Formula Mass (Mr)`."
+        },
+        {
+          "question": "(CHEMISTRY) Compare Exothermic and Endothermic reactions.",
+          "answer": "`Exothermic`: transfers energy to surroundings, temperature rises (e.g. combustion, neutralisation).\n`Endothermic`: takes in energy from surroundings, temperature drops (e.g. thermal decomposition)."
+        },
+        {
+          "question": "(CHEMISTRY) What is Oxidation and Reduction in terms of electrons (OIL RIG)?",
+          "answer": "`Oxidation Is Loss` of electrons.\n`Reduction Is Gain` of electrons."
+        },
+        {
+          "question": "(CHEMISTRY) What are the products at the cathode and anode during electrolysis?",
+          "answer": "Positive cations move to the negative `Cathode` and gain electrons (reduction).\nNegative anions move to the positive `Anode` and lose electrons (oxidation)."
+        },
+        {
+          "question": "(CHEMISTRY) What five factors increase the rate of a chemical reaction?",
+          "answer": "Increasing `temperature`, increasing `concentration` (or pressure of gases), increasing `surface area`, and adding a `catalyst` (lowers activation energy)."
+        },
+        {
+          "question": "(CHEMISTRY) Compare Alkanes and Alkenes.",
+          "answer": "`Alkanes` are saturated hydrocarbons with single C-C bonds (formula CnH2n+2).\n`Alkenes` are unsaturated hydrocarbons with at least one C=C double bond (formula CnH2n) and turn bromine water colourless."
+        },
+        {
+          "question": "(CHEMISTRY) What are the three main greenhouse gases and their human sources?",
+          "answer": "`Carbon dioxide` (burning fossil fuels, deforestation), `Methane` (cattle farming, landfill, rice fields), and `Water vapour`."
+        },
+        {
+          "question": "(PHYSICS) List the key Energy equations (Kinetic, Gravitational Potential, Power).",
+          "answer": "`Ek = 0.5 x m x v^2`\n`Ep = m x g x h`\n`Power = Energy Transferred / Time` (P = E / t)."
+        },
+        {
+          "question": "(PHYSICS) List the key Electricity equations (Charge, Potential Difference, Power).",
+          "answer": "`Q = I x t` (Charge = Current x Time)\n`V = I x R` (Potential Difference = Current x Resistance)\n`P = V x I` and `P = I^2 x R`."
+        },
+        {
+          "question": "(PHYSICS) Compare Series and Parallel circuits.",
+          "answer": "`Series`: same current everywhere; potential difference is shared; total resistance adds up.\n`Parallel`: potential difference is the same across branches; current splits; total resistance decreases."
+        },
+        {
+          "question": "(PHYSICS) Compare Alpha, Beta, and Gamma radiation.",
+          "answer": "`Alpha`: 2 protons + 2 neutrons, high ionising power, stopped by paper.\n`Beta`: fast electron, moderate ionising power, stopped by thin aluminium.\n`Gamma`: electromagnetic wave, low ionising power, reduced by thick lead/concrete."
+        },
+        {
+          "question": "(PHYSICS) State Newton's Three Laws of Motion.",
+          "answer": "1st: An object stays at rest or constant velocity unless a resultant force acts.\n2nd: `F = m x a`.\n3rd: Every action force has an equal and opposite reaction force."
+        },
+        {
+          "question": "(PHYSICS) What is the wave speed equation and compare Transverse vs. Longitudinal waves?",
+          "answer": "`Wave Speed = Frequency x Wavelength` (v = f x lambda).\n`Transverse`: oscillations perpendicular to energy transfer (light, water).\n`Longitudinal`: oscillations parallel to energy transfer (sound)."
+        },
+        {
+          "question": "(PHYSICS) List the Electromagnetic Spectrum in order from longest to shortest wavelength.",
+          "answer": "`Radio, Microwave, Infrared, Visible Light, Ultraviolet, X-ray, Gamma`.\nLonger wavelength = lower frequency and lower energy."
+        }
+      ]
+    },
+    "MATHS": {
+      "cards": [
+        {
+          "question": "What is the Quadratic Formula?",
+          "answer": "`x = (-b +/- sqrt(b^2 - 4ac)) / 2a` for equations in the form ax^2 + bx + c = 0."
+        },
+        {
+          "question": "State Pythagoras' Theorem and Trigonometry ratios (SOH CAH TOA).",
+          "answer": "`a^2 + b^2 = c^2` (for right-angled triangles).\n`sin(x) = Opp/Hyp`, `cos(x) = Adj/Hyp`, `tan(x) = Opp/Adj`."
+        },
+        {
+          "question": "State the Sine Rule and Cosine Rule for non-right-angled triangles.",
+          "answer": "`Sine Rule`: a / sin(A) = b / sin(B) = c / sin(C).\n`Cosine Rule`: a^2 = b^2 + c^2 - 2bc cos(A).\n`Area`: 0.5 x a x b x sin(C)."
+        },
+        {
+          "question": "List the key Area and Volume formulas (Circle, Trapezium, Cylinder, Prism).",
+          "answer": "`Circle Area`: pi x r^2 | `Circumference`: pi x d.\n`Trapezium Area`: 0.5 x (a + b) x h.\n`Prism/Cylinder Volume`: Cross-sectional Area x Length."
+        },
+        {
+          "question": "State the key Circle Theorems.",
+          "answer": "1. Angle at centre is twice angle at circumference.\n2. Angle in a semicircle is `90 degrees`.\n3. Opposite angles in a cyclic quadrilateral add to `180 degrees`.\n4. Tangent meets radius at `90 degrees`."
+        },
+        {
+          "question": "What are the Index Laws?",
+          "answer": "`a^m x a^n = a^(m+n)`\n`a^m / a^n = a^(m-n)`\n`(a^m)^n = a^(mn)`\n`a^0 = 1` | `a^(-n) = 1 / a^n` | `a^(1/n) = nth root of a`."
+        },
+        {
+          "question": "How do you calculate Compound Interest / Depreciation?",
+          "answer": "`Final Amount = Initial Amount x (Multiplier)^years`.\nFor 5% increase, multiplier = 1.05. For 12% decrease, multiplier = 0.88."
+        },
+        {
+          "question": "What is the equation of a straight line and how do you find parallel/perpendicular gradients?",
+          "answer": "`y = mx + c` (m = gradient, c = y-intercept).\n`Parallel` lines have the exact same gradient (m1 = m2).\n`Perpendicular` gradients are negative reciprocals (m1 x m2 = -1)."
+        }
+      ]
+    },
+    "COMPUTER SCIENCE": {
+      "cards": [
+        {
+          "question": "What are the main components of the CPU (Von Neumann architecture)?",
+          "answer": "`ALU` (Arithmetic Logic Unit): performs calculations and logic.\n`CU` (Control Unit): decodes instructions and controls data flow.\n`Cache`: fast memory inside CPU storing frequently used instructions.\n`Registers`: MAR, MDR, Program Counter (PC), Accumulator."
+        },
+        {
+          "question": "Explain the Fetch-Decode-Execute (FDE) cycle.",
+          "answer": "`Fetch`: PC holds address of next instruction, copied to MAR, fetched from RAM into MDR, PC increments.\n`Decode`: CU interprets the instruction.\n`Execute`: Instruction is carried out (e.g. calculation in ALU, result stored in Accumulator)."
+        },
+        {
+          "question": "What factors affect CPU performance?",
+          "answer": "`Clock Speed` (cycles per second in GHz), `Number of Cores` (simultaneous instruction processing), and `Cache Size` (more fast on-chip memory reduces RAM access)."
+        },
+        {
+          "question": "Compare RAM, ROM, and Virtual Memory.",
+          "answer": "`RAM`: volatile primary memory holding open OS, programs, and data.\n`ROM`: non-volatile memory storing the bootstrap/BIOS startup instructions.\n`Virtual Memory`: section of secondary storage used when RAM is full."
+        },
+        {
+          "question": "Compare Magnetic, Solid State (SSD), and Optical storage.",
+          "answer": "`Magnetic (HDD)`: high capacity, cheap per GB, moving parts (fragile).\n`Solid State (SSD)`: very fast, durable, silent, no moving parts, more expensive per GB.\n`Optical (CD/DVD)`: cheap, portable, low capacity, easily scratched."
+        },
+        {
+          "question": "How do you convert between Binary, Denary, and Hexadecimal?",
+          "answer": "`Binary`: base-2 (place values 128, 64, 32, 16, 8, 4, 2, 1).\n`Hexadecimal`: base-16 (0-9 and A=10 to F=15; each hex digit equals 4 binary bits / 1 nibble)."
+        },
+        {
+          "question": "How are Images and Sound represented in Binary?",
+          "answer": "`Images`: grid of pixels; File Size = Width x Height x Colour Depth.\n`Sound`: analogue wave sampled at intervals; File Size = Sample Rate x Bit Depth x Duration."
+        },
+        {
+          "question": "Compare Lossy and Lossless compression.",
+          "answer": "`Lossy`: permanently removes data to shrink file size significantly (JPEG, MP3).\n`Lossless`: reduces file size using patterns without losing data so original file can be restored (PNG, ZIP, FLAC)."
+        },
+        {
+          "question": "Compare Star and Mesh network topologies.",
+          "answer": "`Star`: all devices connect to a central switch; easy to add devices, but if the switch fails the whole network fails.\n`Mesh`: devices connect directly to many/all others; no single point of failure, expensive/complex wiring."
+        },
+        {
+          "question": "What is the difference between IP Address, MAC Address, DNS, and Protocols?",
+          "answer": "`MAC Address`: permanent hardware ID assigned to a NIC (hexadecimal).\n`IP Address`: logical address assigned to a device on a network (IPv4/IPv6).\n`DNS`: translates human domain names into IP addresses.\n`Protocols`: HTTP/HTTPS, FTP, SMTP, IMAP, TCP/IP."
+        },
+        {
+          "question": "List common Cyber Security threats and prevention methods.",
+          "answer": "`Threats`: Malware, Phishing, Brute-force attacks, DoS/DDoS, SQL Injection, Social Engineering.\n`Prevention`: Firewalls, Encryption, Penetration testing, Anti-malware, Strong passwords, User access levels."
+        },
+        {
+          "question": "Compare Linear Search and Binary Search.",
+          "answer": "`Linear Search`: checks every item in order from start to end; works on unsorted lists.\n`Binary Search`: repeatedly checks the middle item and discards half the list; much faster, but requires a `sorted list`."
+        },
+        {
+          "question": "Compare Bubble Sort, Merge Sort, and Insertion Sort.",
+          "answer": "`Bubble Sort`: compares and swaps adjacent pairs repeatedly (simple, slow on large lists).\n`Merge Sort`: divides list into halves until single items, then merges in order (fast divide-and-conquer).\n`Insertion Sort`: takes each item and inserts it into its correct position in the sorted section."
+        },
+        {
+          "question": "What are the three programming constructs and what is SQL syntax?",
+          "answer": "`Constructs`: Sequence, Selection (IF/ELIF/ELSE), Iteration (FOR/WHILE).\n`SQL`: `SELECT` columns `FROM` table `WHERE` condition (wildcards: * for all columns, % for pattern matching)."
+        },
+        {
+          "question": "Compare High-Level vs. Low-Level languages and Compilers vs. Interpreters.",
+          "answer": "`High-Level` (Python): human-readable, portable, needs translation.\n`Compiler`: translates entire source code into an executable machine code file at once.\n`Interpreter`: translates and executes code line by line (easier for debugging)."
+        },
+        {
+          "question": "What are the main UK laws affecting Computer Science?",
+          "answer": "`Data Protection Act 2018 (GDPR)`: governs safe, lawful handling of personal data.\n`Computer Misuse Act 1990`: makes hacking and spreading malware illegal.\n`Copyright, Designs and Patents Act 1988`: protects intellectual property.\n`Software Licences`: Open Source vs. Proprietary."
+        }
+      ]
+    },
+    "BUSINESS": {
+      "cards": [
+        {
+          "question": "What is Enterprise and what are the four Factors of Production?",
+          "answer": "Enterprise is spotting a business opportunity and taking risks to set up a business.\n`Factors of Production`: Land, Labour, Capital, and Enterprise."
+        },
+        {
+          "question": "Compare Sole Traders, Partnerships, Private Limited (Ltd), and Public Limited (Plc) companies.",
+          "answer": "`Sole Trader / Partnership`: easy to set up, owner keeps profits, `unlimited liability`.\n`Ltd`: owned by shareholders (shares sold privately), `limited liability`.\n`Plc`: shares traded publicly on the stock exchange, `limited liability`, risk of hostile takeover."
+        },
+        {
+          "question": "What is the difference between Limited and Unlimited Liability?",
+          "answer": "`Unlimited liability`: owners are personally responsible for all business debts and could lose personal assets.\n`Limited liability`: shareholders are legally separate from the business and only risk losing the money they invested."
+        },
+        {
+          "question": "What are the 4 Ps of the Marketing Mix?",
+          "answer": "`Product` (design, USP, product life cycle), `Price` (skimming, penetration, competitive, cost-plus), `Place` (retail, e-commerce, distribution), and `Promotion` (advertising, sales promotions, PR)."
+        },
+        {
+          "question": "Compare Primary and Secondary Market Research.",
+          "answer": "`Primary`: collecting brand-new, first-hand data tailored to your business (surveys, interviews, focus groups).\n`Secondary`: using existing published data (government census, Mintel reports, competitor websites)."
+        },
+        {
+          "question": "What are the key Finance formulas (Revenue, Costs, Profit, Break-Even, Gross/Net Profit Margin)?",
+          "answer": "`Revenue = Price x Quantity`\n`Total Costs = Fixed Costs + Variable Costs`\n`Profit = Total Revenue - Total Costs`\n`Break-Even = Fixed Costs / (Selling Price - Variable Cost per unit)`\n`Gross Profit = Revenue - Cost of Sales`."
+        },
+        {
+          "question": "What is the difference between Cash Flow and Profit?",
+          "answer": "`Cash flow` is the physical movement of money into and out of a business over time (needed to pay day-to-day bills and avoid insolvency).\n`Profit` is the financial surplus left after subtracting all costs from revenue."
+        },
+        {
+          "question": "Compare Internal and External Sources of Finance.",
+          "answer": "`Internal`: Retained profit, selling assets, owner's personal savings (no interest paid).\n`External`: Bank loan, overdraft, trade credit, share capital, venture capital, crowdfunding."
+        },
+        {
+          "question": "Compare Internal (Organic) vs. External (Inorganic) Growth.",
+          "answer": "`Organic Growth`: growing from within by opening new stores, launching new products, or e-commerce.\n`External Growth`: growing rapidly via `Mergers` (two businesses join) or `Takeovers` (one buys another)."
+        },
+        {
+          "question": "Compare Flow Production, Batch Production, and Job Production.",
+          "answer": "`Job`: one-off custom items made to order (high quality, high unit cost).\n`Batch`: groups of identical items made together (flexible).\n`Flow`: continuous mass production on an assembly line (low unit cost via economies of scale)."
+        },
+        {
+          "question": "What is Just-In-Time (JIT) stock control vs. Just-In-Case (Buffer Stock)?",
+          "answer": "`JIT`: stock arrives only when needed for production, saving warehouse costs but risking delays if suppliers fail.\n`Buffer Stock`: holding reserve stock to meet sudden spikes in demand."
+        },
+        {
+          "question": "What are Motivation methods (Financial vs. Non-Financial) and Organisational Structures?",
+          "answer": "`Financial`: wages, salary, commission, bonus, profit sharing.\n`Non-Financial`: job rotation, job enrichment, autonomy, training, promotion.\n`Structures`: Tall (many layers, narrow span of control) vs. Flat (few layers, wide span of control)."
+        },
+        {
+          "question": "How do External Influences (Interest Rates, Exchange Rates, Unemployment, Ethics) affect businesses?",
+          "answer": "`Higher Interest Rates`: borrowing costs more, consumers save more and spend less.\n`Strong Pound (SPICED)`: Imports Cheaper, Exports Dearer.\n`Ethics/Environment`: sustainable practices improve brand reputation and customer loyalty."
         }
       ]
     },
@@ -104,97 +428,77 @@
       "cards": [
         {
           "question": "What are the three elements of the Exposure Triangle?",
-          "answer": "`Aperture`, `Shutter Speed`, and `ISO`.\nBalancing these three controls how light or dark an image is, alongside depth of field and motion blur."
+          "answer": "`Aperture`, `Shutter Speed`, and `ISO`.\nBalancing these three controls image brightness alongside depth of field, motion blur, and digital grain."
         },
         {
-          "question": "How does Aperture affect depth of field?",
-          "answer": "A wide aperture (low f-stop like f/1.8) creates a `shallow depth of field` (blurred background). A narrow aperture (high f-stop like f/16) creates a `deep depth of field` (everything in focus)."
+          "question": "How does Aperture (f-stop) control light and Depth of Field?",
+          "answer": "Wide aperture (low f-number like `f/1.8`) lets in lots of light and creates a `shallow depth of field` (blurred background, ideal for portraits).\nNarrow aperture (high f-number like `f/16`) lets in less light and creates a `deep depth of field` (everything sharp, ideal for landscapes)."
         },
         {
-          "question": "What is the Rule of Thirds?",
-          "answer": "A compositional guideline dividing an image into a 3x3 grid.\nPlacing key subjects along the lines or intersections creates a more balanced and engaging photograph."
+          "question": "How does Shutter Speed control light and movement?",
+          "answer": "Fast shutter speed (e.g. `1/1000s`) freezes fast-moving subjects cleanly.\nSlow shutter speed (e.g. `1/15s` or `2s`) creates `motion blur`, silky water, or light trails (requires a tripod)."
         },
         {
-          "question": "What is the effect of a fast vs. slow Shutter Speed?",
-          "answer": "A fast shutter speed (e.g. 1/1000s) `freezes motion`. A slow shutter speed (e.g. 1/15s) creates `motion blur` or light trails."
+          "question": "What is ISO and what is the trade-off of increasing it?",
+          "answer": "`ISO` controls the camera sensor's sensitivity to light.\nRaising ISO allows shooting in dark environments without flash, but increases `digital noise` (grain) and reduces image sharpness."
         },
         {
-          "question": "What are the four GCSE Assessment Objectives (AO1–AO4)?",
-          "answer": "AO1: Develop ideas through artist research.\nAO2: Refine work by experimenting with media and techniques.\nAO3: Record ideas and observations (photoshoots and annotations).\nAO4: Present a personal and meaningful final outcome."
-        }
-      ]
-    },
-    "COMPUTER SCIENCE": {
-      "cards": [
-        {
-          "question": "What is the purpose of the CPU and what is the FDE cycle?",
-          "answer": "The CPU processes data and instructions.\nIt runs the `Fetch-Decode-Execute` cycle: fetching an instruction from RAM, decoding it in the Control Unit, and executing it via the ALU."
+          "question": "List key Compositional Rules in Photography.",
+          "answer": "`Rule of Thirds`: placing focal points along a 3x3 grid.\n`Leading Lines`: natural or architectural lines guiding the viewer's eye.\n`Framing`: using doorways, windows, or branches around the subject.\n`Negative Space` & `Symmetry`."
         },
         {
-          "question": "What is the difference between RAM and ROM?",
-          "answer": "`RAM` is volatile memory storing currently running programs and data.\n`ROM` is non-volatile memory storing the bootstrap/BIOS needed to start the computer."
+          "question": "What are the four GCSE Art & Design / Photography Assessment Objectives (AO1–AO4)?",
+          "answer": "`AO1`: Develop ideas through critical investigation of photographers and artists.\n`AO2`: Refine work by exploring media, lighting, darkroom, and digital editing (Photoshop) techniques.\n`AO3`: Record ideas, contact sheets, photoshoots, and reflective annotations.\n`AO4`: Present a personal, meaningful final piece."
         },
         {
-          "question": "What are the three basic programming constructs?",
-          "answer": "`Sequence` (running code line by line), `Selection` (making decisions with IF/ELSE), and `Iteration` (repeating code with FOR/WHILE loops)."
+          "question": "How should you structure a strong Photographer Analysis (AO1) and Annotation (AO3)?",
+          "answer": "`Content` (what is shown), `Form` (composition, colour, tone, lighting), `Process` (camera settings, darkroom/editing techniques), `Mood` (atmosphere/meaning), and `Connection` (how it inspires your next shoot)."
         },
         {
-          "question": "What is the difference between lossy and lossless compression?",
-          "answer": "`Lossy` permanently removes data to reduce file size (e.g. JPEG, MP3).\n`Lossless` reduces file size without losing any original data so it can be perfectly restored (e.g. PNG, ZIP)."
+          "question": "What is White Balance and Lighting Direction (Rembrandt, Butterfly, Backlighting)?",
+          "answer": "`White Balance`: adjusts colour temperature (Kelvin) so whites look neutral under warm tungsten or cool daylight.\n`Rembrandt Lighting`: 45-degree key light creating a triangle of light on the shadowed cheek.\n`Backlighting`: light behind subject creating silhouettes or rim light."
         },
         {
-          "question": "How does a firewall protect a network?",
-          "answer": "A firewall monitors incoming and outgoing network traffic and blocks unauthorised access based on a set of security rules."
+          "question": "Compare RAW vs. JPEG file formats in Photography.",
+          "answer": "`RAW`: uncompressed sensor data preserving maximum detail for non-destructive editing.\n`JPEG`: compressed, smaller file size, ready to share immediately but loses editing flexibility."
         }
       ]
     },
     "GRAPHIC DESIGN": {
       "cards": [
         {
-          "question": "What is the difference between Serif and Sans-Serif typography?",
-          "answer": "`Serif` fonts have small decorative strokes at the ends of letters (traditional, formal). `Sans-Serif` fonts do not have these strokes (modern, clean, easy to read on screens)."
+          "question": "Compare Serif, Sans-Serif, Script, and Display typefaces.",
+          "answer": "`Serif`: small decorative strokes at letter ends (traditional, authoritative, print books).\n`Sans-Serif`: clean lines without strokes (modern, minimal, high legibility on screens).\n`Script`: mimics handwriting/calligraphy.\n`Display`: decorative fonts for large headlines only."
         },
         {
-          "question": "What is the difference between RGB and CMYK colour modes?",
-          "answer": "`RGB` (Red, Green, Blue) is an additive colour model used for digital screens.\n`CMYK` (Cyan, Magenta, Yellow, Key/Black) is a subtractive ink model used for commercial printing."
+          "question": "Define Kerning, Tracking, Leading, and Alignment in Typography.",
+          "answer": "`Kerning`: adjusting space between two individual letters.\n`Tracking`: uniform letter spacing across an entire word or paragraph.\n`Leading`: vertical spacing between baselines of text.\n`Alignment`: left, right, centred, or justified text."
         },
         {
-          "question": "What is the difference between Raster (Bitmap) and Vector graphics?",
-          "answer": "Raster images are made of pixels and lose quality when scaled up (e.g. Photoshop). Vector images use mathematical paths and can scale infinitely without pixelation (e.g. Illustrator)."
+          "question": "Compare RGB and CMYK colour modes.",
+          "answer": "`RGB` (Red, Green, Blue): additive light model used for digital screens and web design.\n`CMYK` (Cyan, Magenta, Yellow, Key/Black): subtractive ink model used for commercial printing."
         },
         {
-          "question": "What is Kerning, Tracking, and Leading in typography?",
-          "answer": "Kerning is the space between two individual letters.\nTracking is the uniform spacing across a whole word or block of text.\nLeading is the vertical space between lines of text."
+          "question": "Compare Raster (Bitmap) and Vector graphics.",
+          "answer": "`Raster` (Photoshop, JPEG/PNG): made of a fixed grid of pixels; loses quality and pixelates when enlarged.\n`Vector` (Illustrator, SVG/EPS): built from mathematical paths and anchor points; scales infinitely without losing sharpness (ideal for logos)."
         },
         {
-          "question": "Why is negative space (white space) important in layout design?",
-          "answer": "Negative space prevents overcrowding, improves readability, and draws the viewer's eye directly to the focal point of the design."
-        }
-      ]
-    },
-    "BUSINESS": {
-      "cards": [
-        {
-          "question": "What is the difference between Limited and Unlimited Liability?",
-          "answer": "Unlimited liability (sole traders, partnerships) means owners are personally responsible for all business debts.\nLimited liability (Ltd, Plc) means shareholders only risk losing the money they invested."
+          "question": "What are DPI, PPI, Bleed, and Crop Marks in print design?",
+          "answer": "`DPI/PPI`: Dots/Pixels Per Inch (`300 DPI` is standard for crisp print; `72 PPI` for web).\n`Bleed`: extra 3mm margin extending artwork past the page edge so no white border shows after trimming.\n`Crop Marks`: lines showing printers where to trim."
         },
         {
-          "question": "What are the 4 Ps of the Marketing Mix?",
-          "answer": "Product, Price, Place, and Promotion.\nBusinesses balance these four elements to meet customer needs and beat competitors."
+          "question": "Explain Colour Theory (Complementary, Analogous, Monochromatic, Warm vs. Cool).",
+          "answer": "`Complementary`: opposite on the colour wheel (high contrast and energy).\n`Analogous`: next to each other on the colour wheel (harmonious and calm).\n`Monochromatic`: tints and shades of a single hue."
         },
         {
-          "question": "What is the formula for Revenue, Total Costs, and Profit?",
-          "answer": "Revenue = Selling Price x Quantity Sold.\nTotal Costs = Fixed Costs + Variable Costs.\nProfit = Total Revenue - Total Costs."
+          "question": "What are the key Principles of Graphic Design (CRAP + Hierarchy)?",
+          "answer": "`Contrast`, `Repetition`, `Alignment`, `Proximity`, and `Visual Hierarchy` (using scale, colour, and placement to guide the viewer's eye in order of importance)."
         },
         {
-          "question": "What is the difference between Cash Flow and Profit?",
-          "answer": "Cash flow is the movement of money into and out of a business over time (used to pay day-to-day bills).\nProfit is the financial surplus left over once all costs are subtracted from revenue."
-        },
-        {
-          "question": "What is Primary vs. Secondary Market Research?",
-          "answer": "Primary research is gathering new, first-hand data directly from customers (e.g. surveys, focus groups).\nSecondary research uses existing data already published (e.g. government statistics, competitor websites)."
+          "question": "What is a Design Brief, Target Audience, and Iterative Design Process?",
+          "answer": "`Design Brief`: client requirements, constraints, deadline, and purpose.\n`Target Audience`: demographic/psychographic profile of end users.\n`Iterative Design`: designing, prototyping, testing/evaluating with client feedback, and refining repeatedly."
         }
       ]
     }
-    }
+  }
 }
