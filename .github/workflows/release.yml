@@ -36,9 +36,19 @@ jobs:
 
       - name: Package Unix binary
         if: runner.os != 'Windows'
+        shell: bash
         run: |
+          BINARY_NAME=$(
+            cargo metadata --no-deps --format-version 1 |
+            python3 -c 'import json,sys; d=json.load(sys.stdin); print(next(t["name"] for p in d["packages"] for t in p["targets"] if "bin" in t["kind"]))'
+          )
+
+          echo "Looking for binary: $BINARY_NAME"
+          find "target/${{ matrix.target }}/release" -maxdepth 1 -type f -printf '%f\n'
+
           tar -C "target/${{ matrix.target }}/release" \
-            -czf "flashed-${{ matrix.target }}.tar.gz" flashed
+            -czf "$BINARY_NAME-${{ matrix.target }}.tar.gz" \
+            "$BINARY_NAME"
 
       - name: Package Windows binary
         if: runner.os == 'Windows'
